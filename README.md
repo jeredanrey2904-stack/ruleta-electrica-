@@ -93,3 +93,16 @@ void loop()
 }
 
 <img width="1432" height="591" alt="image" src="https://github.com/user-attachments/assets/e43ed7ef-f970-4aee-86b5-7b2c52047f57" />
+[bom (1).csv](https://github.com/user-attachments/files/30158497/bom.1.csv)
+Name,Quantity,Component
+"U1",1," Arduino Uno R3"
+"D1",1,"Red LED"
+"D2",1,"Green LED"
+"D3",1,"Yellow LED"
+"D4",1,"Orange LED"
+"D5",1,"Blue LED"
+"S1",1," Pushbutton"
+"R1, R2, R3, R4, R5, R6, R7",7,"1 kΩ Resistor"
+"PIEZO1",1," Piezo"
+"D6",1,"White LED"
+
